@@ -2,7 +2,7 @@
 
 Open-source [MCP](https://modelcontextprotocol.io) server that connects **QuickBooks Desktop** (Pro, Premier, Enterprise) to LLMs and agents.
 
-[![npm](https://img.shields.io/npm/v/@devwithmj/quickbooks-mcp?label=npm)](https://www.npmjs.com/package/@devwithmj/quickbooks-mcp) [![NuGet](https://img.shields.io/nuget/v/DevWithMJ.QuickBooks.Mcp?label=NuGet)](https://www.nuget.org/packages/DevWithMJ.QuickBooks.Mcp) [![Release](https://img.shields.io/github/v/release/devwithmj/quickbooks-mcp)](https://github.com/devwithmj/quickbooks-mcp/releases) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![npm](https://img.shields.io/npm/v/@devwithmj/quickbooks-mcp?label=npm)](https://www.npmjs.com/package/@devwithmj/quickbooks-mcp) [![NuGet](https://img.shields.io/nuget/v/DevWithMJ.QuickBooks.Mcp?label=NuGet)](https://www.nuget.org/packages/DevWithMJ.QuickBooks.Mcp) [![Release](https://img.shields.io/github/v/release/devwithmj/quickbooks-mcp)](https://github.com/devwithmj/quickbooks-mcp/releases) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![devwithmj/quickbooks-mcp MCP server](https://glama.ai/mcp/servers/devwithmj/quickbooks-mcp/badges/score.svg)](https://glama.ai/mcp/servers/devwithmj/quickbooks-mcp)
 
 > Status: pre-1.0. Run so far against QuickBooks Desktop Enterprise Accountant 24.0 with Intuit's sample company file; other editions and years are not yet tested (see [COMPATIBILITY.md](docs/COMPATIBILITY.md), and the [tester guide](docs/TESTER-GUIDE.md) if you can help).
 

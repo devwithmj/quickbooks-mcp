@@ -12,7 +12,7 @@ The server is read-only by default. Creating, changing, deleting and voiding rec
 
 ## What it runs
 
-The plugin installs `@devwithmj/quickbooks-mcp` from the npm registry at the exact version pinned in `package-lock.json`, then starts it with `node`. On first start it downloads a checksummed Windows executable from the project's GitHub release. The program talks to the QuickBooks installed on your computer through its local SDK.
+The plugin runs `@devwithmj/quickbooks-mcp` from the npm registry with `npx`, at the exact version pinned in `.mcp.json`. It needs Node.js 18 or later. On first start it downloads a checksummed Windows executable from the project's GitHub release. The program talks to the QuickBooks installed on your computer through its local SDK.
 
 ## Privacy Policy
 

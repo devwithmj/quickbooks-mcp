@@ -16,7 +16,7 @@ That is the whole manual part. One workflow (`.github/workflows/release.yml`) th
 | `mcpb` | `.mcpb` bundles attached to the release |
 | `registry` | publish to the official MCP Registry |
 
-Secrets needed: `NPM_TOKEN`, `NUGET_API_KEY`. The registry job uses GitHub OIDC and needs none.
+Secret needed: `NPM_TOKEN`. The nuget job uses nuget.org trusted publishing (a policy for this repository and `release.yml`), and the registry job uses GitHub OIDC, so neither needs one.
 
 Commit titles are the changelog, so keep them in the form `type(scope): summary` (the repository already requires this). Types are grouped as
 Features (`feat`), Fixes (`fix`), Performance, Security, Documentation and Maintenance (`test`, `build`, `ci`, `chore`, `refactor`).
@@ -58,7 +58,7 @@ GitHub release, refuses it unless it matches that checksum, caches it under `%LO
 
 ## NuGet package (dnx)
 The `nuget` job packs `src/QuickBooks.Mcp.Server` as the .NET tool `DevWithMJ.QuickBooks.Mcp` (package types `DotnetTool` and `McpServer`,
-with `.mcp/server.json` stamped with the release version) and pushes it to nuget.org; it needs a `NUGET_API_KEY` secret.
+with `.mcp/server.json` stamped with the release version) and pushes it to nuget.org; it uses trusted publishing, so there is no API key to rotate.
 
 ```
 dnx DevWithMJ.QuickBooks.Mcp --yes

@@ -31,7 +31,7 @@ Order matters: the official registry first, because several directories read fro
 - [ ] **PulseMCP**: ingests from the official registry; not checked yet (the site refused an automated request). Check the listing in a browser and claim it if needed.
 - [ ] **VS Code MCP gallery / GitHub MCP registry**: read the official registry; not checked yet.
 - [x] **Glama**: claimed, and the description now says Desktop, Windows, not Online. Its discovery score is low because Glama tests servers in a Linux container and this one needs QuickBooks on Windows; that is expected.
-- [x] **Claude directory (plugin)**: submitted from `packaging/claude-plugin`; waiting for review. The directory no longer takes `.mcpb` bundles for local servers.
+- [ ] **Claude directory (plugin)**: submitted from `packaging/claude-plugin` and refused (checked 2026-12-26). Local MCP servers are accepted only from Verified organizations, so request that first (developer portal > Help and appeals > Request verified), then resubmit. The directory no longer takes `.mcpb` bundles for local servers.
 - [x] **Claude Code marketplace**: this repository is one (`.claude-plugin/marketplace.json`); see the README for the two commands.
 - [ ] **awesome-mcp-servers**: pull request open (punkpeye/awesome-mcp-servers#16864), waiting for the maintainers.
 - [ ] **Intuit "Apps for QuickBooks Desktop"**: needs a technical review requested through an Intuit developer support ticket, then a developer account for the listing. Not sent yet.

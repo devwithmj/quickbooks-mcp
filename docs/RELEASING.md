@@ -48,7 +48,7 @@ The executables are not signed yet because no certificate is available. Until th
 verify the checksum and attestation instead. When a certificate exists, sign in the workflow after publish and before the checksum step.
 
 ## Claude plugin
-The `plugin` job runs after npm. It pins `packaging/claude-plugin` (manifest version, `package.json` and `package-lock.json`) to the version just published and opens a pull request, because the directory reads the plugin from `main`. Merge that pull request after each release. The job needs the repository setting that lets Actions create pull requests (Settings > Actions > General), and it waits up to ten minutes for npm to list the new version.
+The `plugin` job runs after npm. It pins `packaging/claude-plugin` (manifest version and the `npx` version in `.mcp.json`) to the version just published and opens a pull request, because the directory reads the plugin from `main`. Merge that pull request after each release. If `main` already names that version, the job does nothing. Do not add a `package.json` or lockfile to the plugin: the directory refuses the install they trigger. The job needs the repository setting that lets Actions create pull requests (Settings > Actions > General).
 
 ## npm launcher
 After the release exists, the `npm` job in the same workflow publishes `packaging/npm` as `@devwithmj/quickbooks-mcp`, with the release's

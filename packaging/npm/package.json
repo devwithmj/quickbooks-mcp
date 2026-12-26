@@ -1,6 +1,6 @@
 {
   "name": "@devwithmj/quickbooks-mcp",
-  "version": "0.1.0",
+  "version": "0.1.7",
   "mcpName": "io.github.devwithmj/quickbooks-mcp",
   "description": "MCP server for QuickBooks Desktop (Windows). Launcher that downloads and runs the verified release build.",
   "license": "MIT",

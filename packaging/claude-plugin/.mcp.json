@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@devwithmj/quickbooks-mcp@0.1.7"
+        "@devwithmj/quickbooks-mcp@0.1.8"
       ],
       "env": {
         "QB_COMPANY_FILE": "${user_config.company_file}"
